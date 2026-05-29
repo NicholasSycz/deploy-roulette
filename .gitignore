@@ -1,0 +1,19 @@
+# Go
+backend/server
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Terraform
+infra/terraform/.terraform/
+infra/terraform/*.tfstate
+infra/terraform/*.tfstate.backup
+infra/terraform/.terraform.lock.hcl
+
+# Pulumi
+infra/pulumi/node_modules/
+infra/pulumi/.pulumi/
+
+# OS
+.DS_Store
